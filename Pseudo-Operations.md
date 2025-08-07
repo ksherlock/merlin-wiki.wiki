@@ -16,9 +16,10 @@ label EXD                   ; merlin 16+
 label EXT
       EXT label [, label]*  ; merlin 16
 
-
+label KBD
+label KBD d-string
 
       FLO string            ; merlin 16+
-      STRL dstring          ; merlin 16+
+      STRL d-string         ; merlin 16+
       LST FILE,filename     ; merlin 16+
 ```
