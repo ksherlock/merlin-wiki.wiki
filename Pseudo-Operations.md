@@ -10,7 +10,7 @@
 label ENT
       ENT label [, label]*  ; merlin 16
 
-label EXD
+label EXD                   ; merlin 16+
       EXD label [, label]*  ; merlin 16+
 
 label EXT
