@@ -1,4 +1,4 @@
-# EXD - define an external direct page label
+# EXD - define a direct page label external to the current REL module.
 
 ```
 label EXD
