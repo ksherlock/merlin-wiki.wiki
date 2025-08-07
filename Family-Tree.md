@@ -7,4 +7,5 @@ Meet the Merlins:
 * [Merlin 64](https://archive.org/details/Merlin_64_Manual) - Circa 1984, for the Commodore 64
 * [Merlin 128](https://archive.org/details/merlin-128-manual) - Circa 1986, for the Commodore 128.
 * [Merlin 32](http://www.brutaldeluxe.fr/products/crossdevtools/merlin/) Circa 2011, a windows/mac/linux/etc cross-assembler.
-* QAsm
+* [QAsm](https://github.com/marketideas/qasm/tree/master/src) - Circa 1990, a Merlin 16+ compatible assembler by Shawn Quick and Lane Roath.
+* [Snap](https://github.com/adamgreen/snapNcrackle) - Circa 2013, an assembler for Prince of Persia (which was written with Merlin 8).
