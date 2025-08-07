@@ -1,4 +1,4 @@
-# EXD
+# EXD - define an external direct page label
 
 ```
 label EXD
