@@ -1,12 +1,21 @@
 
 ```
+      DO expr
+      ELSE
+      FIN
+      IF char,]var
+      IF char=]var
+      IF mx-expr            ; merlin 16
 
+label ENT
+      ENT label [, label]*  ; merlin 16
+
+label EXD
+      EXD label [, label]*  ; merlin 16+
 
 label EXT
       EXT label [, label]*  ; merlin 16
 
-label EXD
-      EXD label [, label]*  ; merlin 16+
 
 
       FLO string            ; merlin 16+
