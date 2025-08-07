@@ -1,0 +1,10 @@
+Meet the Merlins:
+
+* [Merlin](https://archive.org/details/merlin-instruction-manual-sds) - Circa 1982, for DOS 3.3
+* [Merlin Pro](https://archive.org/details/MerlinProFullScreenEditor) - Circa 1985, for DOS 3.3 and ProDOS
+* [Merlin 16](https://archive.org/details/Merlin_816_Macro_Assembler_Manual) - Circa 1987, for the Apple IIgs and IIe/IIc with a 65802
+* [Merlin 16+](https://archive.org/details/Merlin_16_Supplementary_Manual) - Circa 1988, for the Apple IIgs
+* [Merlin 64](https://archive.org/details/Merlin_64_Manual) - Circa 1984, for the Commodore 64
+* [Merlin 128](https://archive.org/details/merlin-128-manual) - Circa 1986, for the Commodore 128.
+* [Merlin 32](http://www.brutaldeluxe.fr/products/crossdevtools/merlin/) Circa 2011, a windows/mac/linux/etc cross-assembler.
+* QAsm
