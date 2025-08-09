@@ -88,6 +88,7 @@ label EXT                    ; merlin pro
       FLO  string            ; merlin 16+
       ADR  expr*             ; merlin 16
       ADRL expr*             ; merlin 16
+      DL   expr*             ; merlin 16+ 4.10
 
 * Miscellaneous
 
@@ -136,7 +137,6 @@ label PEK  expr
       LIB  filename
       BEL
       XC-
-      DL   expr*
       BYT  expr*
       BTR                    ; bne alias
       BFL                    ; beq alias
