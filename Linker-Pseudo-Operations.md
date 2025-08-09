@@ -22,6 +22,7 @@
       LIB  pathname
       ENT
       EXT
+label EXT                 ; merlin 16+
       NOL                 ; merlin 16+
       FAS                 ; merlin 16+
       POS  label | null   ; merlin 16+
