@@ -120,5 +120,9 @@ label MAC
       PMC  macro [; expr]*
       >>>  macro [; expr]*
 
+
+* Merlin-32
+
+      PUTBIN filename
       
 ```
