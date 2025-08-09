@@ -35,15 +35,16 @@ label GEQ
 label =
 label KBD
 
+      CMD  ...            ; merlin 16+
+
       RTY  expr           ; merlin 16+ 4.09
       RID  expr           ; merlin 16+ 4.09
       RAT  expr           ; merlin 16+ 4.09
       RES  pathname       ; merlin 16+ 4.09
       FIL  pathname       ; merlin 16+ 4.09
+
 * Merlin 32
       AUX  expr
-      DSK  filename
-      TYP  expr
       XPL
       BSZ  expr
       LNA  string
