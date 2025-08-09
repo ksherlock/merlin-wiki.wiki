@@ -55,7 +55,7 @@ label EXT                    ; merlin pro
       DAT  expr              ; merlin 16+
       CYC  OFF | AVE | null  ; merlin pro
       CYC  FLAGS             ; merlin 8/16
-      TTL  string            ; merlin 16
+      TTL  string            ; merlin 16, merlin-128
 
 * Strings
 * as of merlin-pro, hexbyte data may be included after the d-string
