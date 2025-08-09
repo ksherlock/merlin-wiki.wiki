@@ -125,4 +125,21 @@ label MAC
 
       PUTBIN filename
       
+* QAsm
+
+      TBX  ON | OFF | LC | UC | null
+      DUP  ON | OFF | null
+      SYM
+label RND
+label PEK  expr
+      MTX  d-string*
+      LIB  filename
+      BEL
+      XC-
+      DL   expr*
+      BYT  expr*
+      BTR                    ; bne alias
+      BFL                    ; beq alias
+      IF   xc-expr
+   
 ```
