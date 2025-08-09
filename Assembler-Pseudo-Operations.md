@@ -86,6 +86,7 @@ label EXT                    ; merlin pro
       DS   \                 ; merlin pro
       DS   \,expr            ; merlin pro
       FLO  string            ; merlin 16+
+      FLO  expr              ; merlin-128
       ADR  expr*             ; merlin 16
       ADRL expr*             ; merlin 16
       DL   expr*             ; merlin 16+ 4.10
