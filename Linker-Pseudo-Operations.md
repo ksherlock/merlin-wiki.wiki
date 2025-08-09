@@ -24,16 +24,16 @@
       EXT
       NOL                 ; merlin 16+
       FAS                 ; merlin 16+
-      POS                 ; merlin 16+
-      LEN                 ; merlin 16+
-      IF
-      DO                  ; merlin 16+
+      POS  label | null   ; merlin 16+
+      LEN  label          ; merlin 16+
+      IF   pathname
+      DO   expr | label   ; merlin 16+
       ELSE                ; merlin 16+
       FIN                 ; merlin 16+
-label EQU
-label GEQ
-label =
-label KBD
+label EQU  expr
+label GEQ  expr
+label =    expr
+label KBD  string
 
       CMD  ...            ; merlin 16+
 
