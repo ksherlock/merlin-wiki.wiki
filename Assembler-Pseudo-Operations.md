@@ -101,6 +101,7 @@ label KBD  d-string          ; merlin pro
       ERR  \expr             ; merlin pro
       SW                     ; merlin 8 only
       XC                     ; merlin pro
+      XC   OFF               ; merlin 16+
       MX   expr              ; merlin pro                    
       USR  ...
       CAS  IN | SE | null    ; merlin 16+
