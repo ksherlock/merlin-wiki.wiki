@@ -3,7 +3,7 @@ Meet the Merlins
 Forefathers:
 
 * TED/Asm - Circa 1978 by Randy Wigginton and Gary Shannon
-* * [EDASM](https://archive.org/details/apple-6502-assembler-editor). Circa 1980 The Merlin REL file format looks very similar...
+* * [EDASM](https://archive.org/details/apple-6502-assembler-editor) - Circa 1980. The Merlin REL file format looks very similar...
 * Big Mac - Circa 1981, by Glen Bredon, published by A.P.P.L.E
 
 Merlin
