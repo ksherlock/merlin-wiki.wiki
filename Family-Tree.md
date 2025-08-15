@@ -9,7 +9,7 @@ Forefathers:
 Merlin
 
 * [Merlin](https://archive.org/details/merlin-instruction-manual-sds) - Circa 1982, for DOS 3.3
-* [Merlin Pro](https://ia800400.us.archive.org/11/items/MerlinProMacroAssembler/Merlin%20Pro%20Manual.pdf) - Circa 1985, for DOS 3.3 and ProDOS
+* [Merlin Pro](https://ia800400.us.archive.org/11/items/MerlinProMacroAssembler/Merlin%20Pro%20Manual.pdf) - Circa 1984, for DOS 3.3 and ProDOS
 * [Merlin 16](https://archive.org/details/Merlin_816_Macro_Assembler_Manual) - Circa 1987, for the Apple IIgs and IIe/IIc with a 65802
 * [Merlin 16+](https://archive.org/details/Merlin_16_Supplementary_Manual) - Circa 1988, for the Apple IIgs (GS/OS)
 * [Merlin 64](https://archive.org/details/Merlin_64_Manual) - Circa 1984, for the Commodore 64
