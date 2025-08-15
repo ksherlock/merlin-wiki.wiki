@@ -8,7 +8,7 @@ This enables [Sweet 16](https://en.wikipedia.org/wiki/SWEET16) opcodes.  If SW, 
 
 ### Compatibility:
 
-* Removed from Merlin 16
+* Only available in 8-bit Apple II versions.
 
 
 
