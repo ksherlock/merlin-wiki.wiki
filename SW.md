@@ -4,7 +4,7 @@
        SW
 ```
 
-This enables [Sweet 16](https://en.wikipedia.org/wiki/SWEET16) opcodes.  If SW, and similarly for [[XC]], is not selected, then those opcode names can be used for macros.  This, if you are not using Sweet 16, you can use macros named ADD, SUB, etc.
+This enables [Sweet 16](https://en.wikipedia.org/wiki/SWEET16) opcodes.  If SW, and similarly for [[XC]], is not selected, then those opcode names can be used for macros.  Thus, if you are not using Sweet 16, you can use macros named `ADD`, `SUB`, etc.
 
 ### Compatibility:
 
