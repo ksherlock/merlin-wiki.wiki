@@ -4,7 +4,7 @@
 * merlin-64 is equivalent to merlin
 * merlin-128 is equivalent to merlin-pro
 * expr* = expr[,expr]*
-* label* = lable[,label]*
+* label* = label[,label]*
 * string is ascii string ('-delimited)
 * d-string uses any delimiter (except ];0-9a-fA-F as of merlin 16+). (merlin-32 only supports ' or ")
 
