@@ -4,7 +4,7 @@ Maximum label length is 13 characters (26 for Merlin 16). A label begins with a 
 
 `@` has a special meaning with the [[LUP]] pseudo op.
 
-Within a macro, `]1` - `]8` refer to the parameters.  `]0`, the number of parameters, may have been added with merlin 16+.
+Within a macro, `]1` - `]8` refer to the parameters.  `]0`, the number of parameters, was added in Merlin 16.
 
 Local labels begin with a `:` and are "attached" to the most recent global label.
 
