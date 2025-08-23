@@ -17,7 +17,7 @@ In Merlin 16, the EXT and [[ENT]] opcodes accept the following syntax:
 
 This makes it possible to declare absolute symbols as entries.  Thus if LABEL1 was an equate instead of a location in the code, then it can still be used as an external by other modules.  Thus it does not have to be equated in all the files using it.  For example, if all three modules in a linked system used the labels HOME, COUT, and BELL, the first module could define these labels with the usual `HOME EQU $FC58`, etc. equates, and then use `ENT HOME,COUT,BELL` to make those equates available to the other modules being linked.  This would avoid having to defined the labels in each of the other modules.
 
-With this particular syntax, you **must not** use a label in the label column.  That will cause the assembler to assumer you are using the more usual syntax.
+With this particular syntax, you **must not** use a label in the label column.  That will cause the assembler to assume you are using the more usual syntax.
 
 
 ### Compatibility
