@@ -9,7 +9,7 @@ This defines the label in the label column as an external label.  This means tha
 
 The value of the label is set to $8000 and will be resolved by the Linker.  In the symbol table listing, the value of an external will be $8000 plus the external reference number ($00-$fe) and the symbol will be flagged with an X.
 
-In Merlin 15, the EXT and [[ENT]] opcodes accept the following syntax:
+In Merlin 16, the EXT and [[ENT]] opcodes accept the following syntax:
 
 ```
        EXT LABEL1,LABEL2,LABEL3 
