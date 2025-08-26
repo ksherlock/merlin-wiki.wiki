@@ -50,7 +50,7 @@ label EXT                    ; merlin pro
       AST  expr
       SKP  expr
       TR   ON | OFF | null
-      TR   ADR               ; merlin 8/16
+      TR   ADR               ; merlin 16
       DAT                    ; merlin pro
       DAT  expr              ; merlin 16+
       CYC  OFF | AVE | null  ; merlin pro
