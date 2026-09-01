@@ -6,7 +6,7 @@
 * expr* = expr[,expr]*
 * label* = label[,label]*
 * string is ascii string ('-delimited)
-* d-string uses any delimiter (except ];0-9a-fA-F as of merlin 16+). (merlin-32 only supports ' or ")
+* d-string uses any delimiter (except ];0-9a-fA-F, as of merlin 16+). (merlin-32 only supports ' or ")
 
 * Directives
 
@@ -23,6 +23,7 @@ label EXT                    ; merlin pro
       EXT  label*            ; merlin 16
 
       ORG  expr
+      ORD
       OBJ  expr
       REL                    ; merlin pro
       PUT  filename
