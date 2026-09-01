@@ -97,6 +97,7 @@ label EXT                    ; merlin pro
 label KBD
 label KBD  d-string          ; merlin pro
       LUP  expr
+      --^
       CHK
       ERR  expr
       ERR  \expr             ; merlin pro
