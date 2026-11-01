@@ -1,4 +1,4 @@
-# ENT - define a label as an ENTry label in a REL module.
+# ENT - define a label as an ENTry label in a REL code module
 
 ```
 label ENT
