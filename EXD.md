@@ -11,4 +11,4 @@ This is the same as [[EXT]] but declares the externals in the operand as direct 
 
 ### Compatibilility
 * Merlin 16+
-* Not supported in Merlin 32
+* Not supported in Merlin 32; use [[EXT]] instead.
