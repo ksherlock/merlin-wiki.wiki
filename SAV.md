@@ -15,6 +15,7 @@ Files saved with the SAV command will be save to BLOAD at the correct address.
 
 ### Compatibility
 * Compatibility with REL files was added in Merlin 16+
+* Not supported in Merlin 32; use [[DSK]] instead.
 
 ### See Also
 * [[DSK]]
