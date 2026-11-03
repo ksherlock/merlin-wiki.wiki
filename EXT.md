@@ -2,7 +2,7 @@
 
 ```
 label  EXT
-       EXT label [, label]*       ; Merlin 16 only
+       EXT  label [, label]*       ; Merlin 16 only
 ```
 
 This defines the label in the label column as an external label.  This means that references to this label within the source will assume the value for LABEL is an as-yet undefined address, presumably found in another module that will be ultimately linked with this source file.  Any external label must be defined as an [[ENT]]ry label in its own REL module, otherwise it will not be reconciled by the Linker since the label would not have been found in any of the other linked modules.  The EXTernal and [[ENT]]ry label concepts are what allows REL modules to communicate and use each other as subroutines, etc.
