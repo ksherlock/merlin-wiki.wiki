@@ -1,4 +1,4 @@
-# CAS - control case sensitivity.
+# CAS - Control case sensitivity.
 
 ```
       CAS  SE
