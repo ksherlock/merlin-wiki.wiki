@@ -31,7 +31,7 @@ label EXT                    ; merlin pro
       SAV  filename
       DSK  filename
       TYP  expr              ; merlin pro
-      TYP  typename          ; merlin 8/16
+      TYP  typename          ; merlin 16+
       END
       DUM  expr              ; merlin pro
       DEND
