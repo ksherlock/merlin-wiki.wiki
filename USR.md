@@ -10,7 +10,7 @@
 
 This is a user-definable pseudo-opcode.  User-loaded code will be called to parse the operand and generate output.  Refer to the Merlin documentation for specifics on the API.
 
-In Merlin 16, the `USR` opcode has been extended to allow up to 10 `USR` opcodes, `USR0 through `USR9`. The Merlin 8 `USR` is equivalent to `USR0` and is upward compatible.
+In Merlin 16, the `USR` opcode has been extended to allow up to 10 `USR` opcodes, `USR0` through `USR9`. The Merlin 8 `USR` is equivalent to `USR0` and is upward compatible.
 
 ## Hashing
 
