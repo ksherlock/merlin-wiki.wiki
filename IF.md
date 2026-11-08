@@ -34,5 +34,6 @@ In QAsm, `IF` can also be used to check the status of the XC bits (0 = 6502, 1 =
 
 ### Compatibility
 
-* Use `,` or `=` as a separator for maximum compatibility.
+* Use `,` or `=` as a separator for maximum compatibility and understandability.
 * xc-expr is only supported in QAsm
+* MX (or XC) must be the first term in the expression to activate mx-expr or xc-expr evaluation
