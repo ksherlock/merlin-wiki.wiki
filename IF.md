@@ -35,7 +35,7 @@ In Merlin 16, `IF` can be used to check the status of the assembler M & X bits. 
 In QAsm, `IF` can also be used to check the status of the XC bits (0 = 6502, 1 = 65c02, 2 = 65816).   
 
 ### Compatibility
-
+* `IF` support was added in Merlin Pro.
 * Use `,` or `=` as a separator for maximum compatibility and understandability.
 * xc-expr is only supported in QAsm
 * MX (or XC) must be the first term in the expression to activate mx-expr or xc-expr evaluation
