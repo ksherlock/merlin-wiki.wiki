@@ -23,12 +23,14 @@ In Merlin 16, `IF` can be used to check the status of the assembler M & X bits. 
       IF MX&l                    ; DO if X is short
       IF MX&l-l                  ; DO if X is long
       IF MX/3                    ; DO if both M and X are short
-      IF MXI3/3                  ; DO if both M and X are long
+      IF MX!3/3                  ; DO if both M and X are long
       IF MX-2/-1                 ; DO if M is long and X is short
       IF MX-3/-1                 ; DO if M is short and X is long
       IF MX+1&3                  ; DO if either M or X or both are long
       IF MX                      ; DO if either M or X or both are short
 ```
+
+(n.b. Merlin 16+ added <, >, =, and # (not equal) operators)
 
 In QAsm, `IF` can also be used to check the status of the XC bits (0 = 6502, 1 = 65c02, 2 = 65816).   
 
