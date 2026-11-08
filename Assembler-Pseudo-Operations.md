@@ -133,7 +133,9 @@ label MAC
 * QAsm
 
       TBX  ON | OFF | LC | UC | null
-      DUP  ON | OFF | null
+      DUP  ON | OFF | null  ; duplicate label control
+      EVL  ON | OFF | null  ; control algebraic evaluation
+      ENC  expr             ; encode (EOR) bytes
       SYM
 label RND
 label PEK  expr
@@ -141,7 +143,7 @@ label PEK  expr
       LIB  filename
       BEL
       XC-
-      BYT  expr*
+      BYT  expr*             ; db/dfb alias
       BTR                    ; bne alias
       BFL                    ; beq alias
       IF   xc-expr
