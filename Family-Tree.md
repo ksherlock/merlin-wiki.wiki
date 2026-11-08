@@ -14,6 +14,7 @@ Merlin
 * [Merlin 16+](https://archive.org/details/Merlin_16_Supplementary_Manual) - Circa 1988, for the Apple IIgs (GS/OS)
 * [Merlin 64](https://archive.org/details/Merlin_64_Manual) - Circa 1984, for the Commodore 64
 * [Merlin 128](https://archive.org/details/merlin-128-manual) - Circa 1986, for the Commodore 128.
+* Merlin Z08 - Circa 1997, a custom version of Merlin 16+ 4.12 by Richard Bennett, used in Marinetti.
 
 Merlin-Compatible
 
