@@ -18,7 +18,7 @@ Merlin
 Merlin-Compatible
 
 * [Merlin 32](http://www.brutaldeluxe.fr/products/crossdevtools/merlin/) Circa 2011, a windows/mac/linux/etc cross-assembler from Brutal Deluxe.
-* [QAsm](https://github.com/marketideas/qasm/tree/master/src) - Circa 1990, a Merlin 16+ compatible assembler/IDE for the IIgs by Shawn Quick and Lane Roath.
+* [QAsm](https://github.com/marketideas/qasm-legacy/tree/master/src) - Circa 1990, a Merlin 16+ compatible assembler/IDE for the IIgs by Shawn Quick and Lane Roath.
 * Merlin Z08 - Circa 1997, an *unauthorized* custom version of Merlin 16+ 4.12 by Richard Bennett, used in Marinetti.
 
 Honorary Mentions
