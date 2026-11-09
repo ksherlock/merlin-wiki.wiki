@@ -8,7 +8,7 @@
 
 This checks to see if char is the leading character of the replacement string for ]var. `IF` cannot be used for testing whether a label is equal to a value, etc. Use the [[DO]] pseudo-op for value tests.
 
-NOTE: Position is important since the assembler checks the first and third characters of the operand for a match. If a match is found then the following code will be assembled. As with [[DO]], this must be terminated with a [[FIN]], with optional [[ELS]]Es between. The comma is not examined, so any character, such as the equal sign, may be used there. For example:
+NOTE: Position is important since the assembler checks the first and third characters of the operand for a match. If a match is found then the following code will be assembled. As with [[DO]], this must be terminated with a [[FIN]], with optional [[ELSE]]s between. The comma is not examined, so any character, such as the equal sign, may be used there. For example:
 
 ```
       IF   "=]1
