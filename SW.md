@@ -52,4 +52,4 @@ fn       DCR  Rn                    ; decrement
 0f       ---                        ; unassigned
 ```
 
-Unassigned opcodes (`$0d`, `$0e`, and `$0f`) are treated by Woz's Sweet 16 interpreter as 2-byte NOPs. This is labeled as `NUL` in the published source code and, as mentioned above, `NUL` will generate a 1-byte `$0x0d`.
+Unassigned opcodes (`$0d`, `$0e`, and `$0f`) are treated by Woz's Sweet 16 interpreter as 2-byte NOPs. This is labeled as `NUL` in the published source code and, as mentioned above, `NUL` will generate a 1-byte `$0d`.
