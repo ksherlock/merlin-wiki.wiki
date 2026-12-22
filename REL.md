@@ -40,3 +40,6 @@ Object files generated with the `REL` opcode are given the file type `LNK` under
 
 ### Compatibility
 * Not supported by Merlin 32
+
+### See Also
+* [[REL File Format]]
